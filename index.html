@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Magical Code Quest - Final Level</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: gold;
+            font-family: Georgia, serif;
+            text-align: center;
+            padding: 60px;
+        }
+
+        pre {
+            background-color: #111;
+            color: lightgreen;
+            padding: 25px;
+            margin-top: 40px;
+            text-align: left;
+            border-radius: 10px;
+            overflow-x: auto;
+        }
+    </style>
+</head>
+
+<body>
+
+<h1>🧙 Magical Code Quest</h1>
+<hr>
+
+<h2>Final Gate: The Sealed Weapon</h2>
+
+<p>
+You have reached the location.
+Your weapon lies hidden behind sealed barriers.
+</p>
+
+<p>
+Solve the puzzle to unlock the gate,
+and your weapon shall be revealed.
+</p>
+
+<pre>
+
+# Final Magical Lock
+# The special number is hidden in simple logic
+
+def find_special_number():
+
+    a = 24
+    b = 9
+    c = 3
+
+    part1 = a * c         
+    part2 = b * c          
+
+    final_number = part1 * part2  
+
+    return final_number % 1000    
+
+
+if __name__ == "__main__":
+
+    secret_number = find_special_number()
+
+    user_input = int(input("Give the special no: "))
+
+    if user_input == secret_number:
+        print("\n✨ Your weapon is unlocked to defeat the Lord Voldemort. ✨")
+        print("Proceed to the final location:")
+        print("..-. ..--- ----- ---..")  
+    else:
+        print("\n❌ Wrong number. The gate remains sealed.")
+
+</pre>
+
+</body>
+</html>
